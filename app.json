@@ -1,0 +1,7 @@
+{
+  "name": "soccer",
+  "displayName": "Soccer",
+  "plugins": [
+    "@notifee/react-native"
+  ]
+}
